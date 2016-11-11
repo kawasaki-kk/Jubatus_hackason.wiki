@@ -1,3 +1,3 @@
 Welcome to the Jubatus_hackason wiki!
 
-[[とりあえず議事録コピペ]]
+[[11月11日（金） ランチミーティング議事録]]
