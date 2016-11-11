@@ -1,5 +1,6 @@
 # Create Jubatus config
 外部～～として、MeCabを利用するような設定
+
 "string_types"と"string_rules"を設定する
 
 ```
