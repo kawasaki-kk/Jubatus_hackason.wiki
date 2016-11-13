@@ -12,4 +12,6 @@ Welcome to the Jubatus_hackason wiki!
 
 [[11月11日（金） ランチミーティング議事録]]
 
+[[11月13日（日） 発表資料]]
+
 [[参考リンク]]
